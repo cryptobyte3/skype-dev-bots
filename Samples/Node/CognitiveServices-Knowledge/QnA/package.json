@@ -8,9 +8,9 @@
     "npm": ">=3.10.3"
   },
   "scripts": {
-    "start": "node app.js",
+    "start": "node init && node app.js",
     "clean": "rimraf node_modules",
-    "start-dev": "npm run installtools && npm run start",
+    "start-dev": "node init && npm run installtools && npm run start",
     "installtools": "npm install rimraf && npm install"
   },
   "author": "yanxz",
